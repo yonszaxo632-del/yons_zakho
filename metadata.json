@@ -1,0 +1,7 @@
+{
+  "name": "DuhokLink: Badini & English Learning",
+  "description": "A specialized translator and English learning app for the Badini dialect (Duhok region). Features include AI chat, A1 vocabulary, and precise translations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
